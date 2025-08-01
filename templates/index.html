@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>SINAY SERVER VIP</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #121212, #232323);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        h1 {
+            margin-bottom: 50px;
+            text-shadow: 2px 2px #000;
+        }
+
+        #sinayBtn {
+            font-size: 28px;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            color: white;
+            background-color: crimson;
+            animation: blink 1.5s infinite;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+
+        @keyframes blink {
+            0%, 100% { background-color: crimson; }
+            50% { background-color: dodgerblue; }
+        }
+
+        #fullscreenMessage {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(0,0,0,0.95);
+            color: #00ffcc;
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            text-align: center;
+            z-index: 9999;
+        }
+
+        #fullscreenMessage h2 {
+            margin-bottom: 20px;
+        }
+
+        #fullscreenMessage p {
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Bienvenue sur le SINAY SERVER</h1>
+    <button id="sinayBtn">SINAY SERVER</button>
+
+    <div id="fullscreenMessage">
+        <h2>🎉 Vous avez gagné le VIP du SINAY SERVER !</h2>
+        <p>📸 Faites une capture d’écran et envoyez-la aux modos pour réclamer votre récompense.</p>
+    </div>
+
+    <script>
+        document.getElementById("sinayBtn").onclick = function() {
+            document.getElementById("fullscreenMessage").style.display = "flex";
+        };
+    </script>
+</body>
+</html>
